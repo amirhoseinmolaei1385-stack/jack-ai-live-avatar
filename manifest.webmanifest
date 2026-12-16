@@ -1,0 +1,10 @@
+{
+  "name": "JACK AI Live Avatar",
+  "short_name": "JACK AI",
+  "lang": "fa",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#10091e",
+  "theme_color": "#170d2d",
+  "description": "JACK AI live avatar prototype"
+}

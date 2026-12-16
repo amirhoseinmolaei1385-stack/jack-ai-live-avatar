@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#170d2d">
+  <meta name="description" content="JACK AI — Live Avatar companion">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <title>JACK AI</title>
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div class="brand"><span class="dot"></span><div><b>JACK AI</b><small>آواتار همراه تو</small></div></div>
+      <button id="soundToggle" class="icon-btn" aria-label="صدا">♫</button>
+    </header>
+
+    <section class="stage">
+      <div class="halo"></div>
+      <div class="avatar" id="avatar" aria-label="جک">
+        <div class="hair back"></div>
+        <div class="neck"></div>
+        <div class="body"><span class="collar">♡</span></div>
+        <div class="head">
+          <div class="hair top-hair"></div>
+          <div class="fringe"></div>
+          <div class="ear left"></div><div class="ear right"></div>
+          <div class="eye e1"></div><div class="eye e2"></div>
+          <div class="blush b1"></div><div class="blush b2"></div>
+          <div class="nose"></div><div class="mouth"></div>
+        </div>
+        <div class="spark s1">✦</div><div class="spark s2">✧</div>
+      </div>
+      <div class="status"><span class="dot"></span> آماده گفتگو</div>
+      <p class="tagline">سلام! من جک هستم <span>♡</span></p>
+      <p class="subline">نسخه آزمایشی رابط زنده</p>
+    </section>
+
+    <section class="chat">
+      <div class="messages" id="messages" aria-live="polite">
+        <div class="bubble jack"><b>JACK</b><p>سلام! خوش اومدی. دوست داری درباره چی صحبت کنیم؟ 💜</p></div>
+      </div>
+      <form id="chatForm" class="composer">
+        <input id="messageInput" autocomplete="off" placeholder="برای جک پیام بنویس..." aria-label="پیام">
+        <button class="send" type="submit" aria-label="ارسال">➤</button>
+      </form>
+      <div class="actions">
+        <button id="micBtn" class="action"><span>🎙</span> صحبت با جک</button>
+        <button id="stopBtn" class="action secondary"><span>■</span> توقف صدا</button>
+      </div>
+      <p id="notice" class="notice">برای آزمایش میکروفون، اجازه دسترسی مرورگر را بده.</p>
+    </section>
+    <footer>JACK AI · Prototype 0.1 · اتصال هوش مصنوعی در مرحله بعد</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
